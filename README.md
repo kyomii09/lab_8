@@ -13,7 +13,7 @@ Part Manager — графическое приложение для учёта �
 
 Исходный проект: [Desktop GUI App With Python & Tkinter](https://github.com/nihathalici/Desktop-GUI-App-With-Python---Tkinter).
 
-В рамках лабораторной работы № 8 проект был подготовлен для запуска в Docker. Добавлены Dockerfile и .dockerignore, настроен запуск графического приложения через X-сервер VcXsrv.
+Был подготовлен для запуска в Docker. Добавлены Dockerfile и .dockerignore, настроен запуск графического приложения через X-сервер VcXsrv.
 
 ## Используемые технологии
 
@@ -86,6 +86,4 @@ docker run --rm -it -e DISPLAY=host.docker.internal:0.0 -v "${PWD}:/app" -w /app
 
 Контейнер автоматически удаляется после завершения работы благодаря параметру `--rm`. Файл базы данных store.db остаётся в папке проекта.
 
-## Авторство
 
-Исходный код приложения основан на проекте nihathalici и учебном примере Brad Traversy / Traversy Media. Docker-конфигурация добавлена в рамках лабораторной работы № 8.
